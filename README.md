@@ -15,11 +15,6 @@ CareerClarity AI accompagne les personnes qui hésitent dans leurs choix profess
 
 L'application a été conçue et livrée en équipe de quatre développeurs en **une semaine de sprint**, dans le cadre du parcours **AI Software** du bootcamp Le Wagon (Batch #2208 Marseille, mars 2026).
 
-## Aperçu
-
-> _Captures d'écran à venir._
-> _Les screenshots seront ajoutés dès la remise en ligne de la démo._
-
 ## Stack technique
 
 | Couche | Choix |
@@ -29,8 +24,8 @@ L'application a été conçue et livrée en équipe de quatre développeurs en *
 | **Authentification** | Devise |
 | **IA conversationnelle** | RubyLLM + API Anthropic Claude (Sonnet) |
 | **Front** | Bootstrap 5, Stimulus, Turbo |
-| **Tests** | RSpec, FactoryBot |
-| **Déploiement** | Scalingo |
+| **Tests** | Minitest (structure Rails par défaut) |
+| **Déploiement** | Scalingo (démo aujourd'hui hors ligne) |
 | **CI / collaboration** | Git, GitHub, méthode agile (sprints + revues de code) |
 
 ## Fonctionnalités clés
