@@ -37,7 +37,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 gem "kramdown"
 gem "rouge"
 gem "kramdown-parser-gfm"
@@ -45,7 +45,7 @@ gem "sprockets-rails"
 gem "bootstrap", "~> 5.3"
 gem "autoprefixer-rails"
 gem "font-awesome-sass", "~> 6.1"
-gem "simple_form", github: "heartcombo/simple_form"
+gem "simple_form"
 gem "sassc-rails"
 gem "devise"
 gem "devise-i18n" # gem de traduction
@@ -75,3 +75,6 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+# json 3.x est incompatible avec execjs (autoprefixer-rails) ; on reste sur la 2.x corrigée
+gem "json", "~> 2.19", ">= 2.19.9"
