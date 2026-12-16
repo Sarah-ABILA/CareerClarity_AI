@@ -1,6 +1,5 @@
 class ChatsController < ApplicationController
   before_action :authenticate_user!
-  before_action :set_chat, only: [:show]
   def index
     @chats = current_user.chats
   end
@@ -30,10 +29,6 @@ class ChatsController < ApplicationController
   end
 
   private
-
-  def set_chat
-    @chat = Chat.find(params[:id])
-  end
 
   def chat_params
     params.require(:chat).permit(:title)

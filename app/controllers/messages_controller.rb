@@ -72,10 +72,6 @@ class MessagesController < ApplicationController
     params.require(:message).permit(:content)
   end
 
-  def set_message
-    @message = Chat.find(params[:id])
-  end
-
   def instructions
     [SYSTEM_PROMPT, chat_context, @chat.system_prompt].compact.join("\n\n")
   end
